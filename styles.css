@@ -1,0 +1,85 @@
+
+:root{
+  --bg:#10131c;
+  --panel:#1a2030;
+  --panel2:#232b3e;
+  --text:#f7f8fb;
+  --muted:#aab3c5;
+  --accent:#7c9cff;
+  --gold:#ffd166;
+  --good:#55d88a;
+  --bad:#ff7b7b;
+  --shadow:0 16px 40px rgba(0,0,0,.25);
+  font-family: Inter, ui-rounded, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; color:var(--text);
+  background:radial-gradient(circle at top,#1d2742 0,#10131c 48%);
+}
+button{font:inherit}
+#app{max-width:980px;margin:0 auto;padding:24px 18px 80px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.brand{font-size:clamp(28px,5vw,46px);font-weight:900;letter-spacing:-.03em}
+.sub{color:var(--muted);font-size:15px}
+.card{
+  background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid rgba(255,255,255,.07);border-radius:24px;padding:20px;box-shadow:var(--shadow)
+}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr!important}}
+.profile{
+  min-height:190px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;
+  transition:.18s transform,.18s border-color;
+}
+.profile:hover{transform:translateY(-2px);border-color:rgba(124,156,255,.6)}
+.avatar{font-size:46px}
+.name{font-weight:900;font-size:28px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted)}
+.pill{background:rgba(255,255,255,.07);padding:7px 10px;border-radius:999px;font-size:13px}
+.btn{
+  border:0;border-radius:16px;padding:14px 18px;background:var(--accent);color:white;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 18px rgba(124,156,255,.18)
+}
+.btn.secondary{background:#2d3850}
+.btn.good{background:var(--good);color:#0b2516}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.13);box-shadow:none}
+.btn.small{padding:9px 12px;border-radius:12px;font-size:14px}
+.hero{padding:24px;margin-bottom:18px}
+.hero h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px)}
+.hero p{margin:0;color:var(--muted)}
+.progress{height:14px;background:#0b0e15;border-radius:999px;overflow:hidden;margin-top:14px}
+.progress>div{height:100%;background:linear-gradient(90deg,#7c9cff,#55d88a);border-radius:inherit}
+.quest-list{display:grid;gap:14px}
+.quest{
+  display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;
+}
+.quest .icon{font-size:30px}
+.quest h3{margin:0 0 4px}
+.quest p{margin:0;color:var(--muted);font-size:14px}
+.score{font-size:13px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.skills{display:grid;gap:12px}
+.skillrow{display:grid;grid-template-columns:120px 1fr 44px;gap:10px;align-items:center}
+.skillbar{height:10px;background:#0b0e15;border-radius:999px;overflow:hidden}
+.skillbar>div{height:100%;background:var(--gold)}
+.modal{
+  position:fixed;inset:0;background:rgba(7,9,14,.76);display:flex;align-items:center;justify-content:center;padding:18px;z-index:20
+}
+.modal .card{width:min(720px,100%);max-height:88vh;overflow:auto}
+.close{float:right}
+.big-note{text-align:center;font-size:90px;font-weight:900;margin:18px 0}
+.listenbox{text-align:center;padding:20px;border-radius:20px;background:#121723;margin:14px 0}
+.meter{height:18px;background:#080b10;border-radius:999px;overflow:hidden}
+.meter>div{height:100%;background:linear-gradient(90deg,var(--bad),var(--gold),var(--good));width:0%}
+.kbd{display:flex;height:140px;justify-content:center;margin:20px 0}
+.white{
+  width:12.5%;max-width:74px;border:1px solid #777;border-radius:0 0 8px 8px;background:white;color:#111;
+  display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font-weight:800;
+}
+.reward{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.reward:last-child{border-bottom:0}
+.notice{padding:12px 14px;border-radius:14px;background:rgba(255,209,102,.1);color:#ffe29a;font-size:14px}
+.footer-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.smallcap{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:800}
+.center{text-align:center}
